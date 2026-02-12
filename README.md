@@ -185,31 +185,6 @@ Try these questions (based on actual PDF content):
 - **Query Response Time**: 3-8 seconds (HuggingFace API)
 - **Memory Usage**: ~2-3 GB RAM
 
-## 🎯 For Interview Demo
-
-### Preparation Checklist
-- [ ] Run notebook cells 0-9 sequentially
-- [ ] Verify vectorstore builds successfully (Cell 5)
-- [ ] Convert to Python script
-- [ ] Launch Streamlit app
-- [ ] Test 2-3 sample queries
-- [ ] Prepare to explain hybrid retrieval approach
-
-### Demo Script
-1. **Show UI** (30 sec): Clean Streamlit interface, sidebar with document info
-2. **Simple Query** (30 sec): "What is CPWD?" → Show quick response
-3. **Table Query** (60 sec): DC charges query → Show table preservation
-4. **Memory Demo** (60 sec): Multi-turn conversation about same topic
-5. **Code Walkthrough** (2 min): Show configuration, hybrid retrieval, endpoint setup
-6. **Architecture Explanation** (2 min): PDF → Chunking → Retrieval → LLM
-
-### Key Talking Points
-- **No model download**: Uses HuggingFace Inference API (works anywhere!)
-- **Hybrid retrieval**: Combines semantic understanding + exact keyword matching
-- **Smart chunking**: Small embeddings, large context windows
-- **Professional UI**: Streamlit provides clean, production-ready interface
-- **Table handling**: Special prompt engineering preserves table formatting
-
 ## 📝 License
 
 For educational and demonstration purposes.
